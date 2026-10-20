@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="Malik Akiev | Electrical Engineering | Software | Robotics" width="100%">
 </p>
 
-I'm a robotics and hardware engineer at **[Tario Marine Technologies](https://tariomarine.com)** in Toronto, building autonomous surface vessel (ASV) hardware across mechanics, electronics, and control software. Before Toronto I graduated top of my year in Electrical Engineering (Automation Technology) and published first-author research on physics-based modeling of compressor performance maps.
+I'm a robotics software intern at **[NEURA Robotics](https://neura-robotics.com)** in Metzingen, Germany. I graduated top of my year in Electrical Engineering (Automation Technology) and published first-author research on [physics-based modeling of compressor performance maps](https://arxiv.org/abs/2603.11317). In April 2027 I will start the M.Sc. Robotics, Cognition, Intelligence at TU Munich.
 
 ---
 
